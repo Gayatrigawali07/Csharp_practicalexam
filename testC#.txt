@@ -1,0 +1,143 @@
+//1.write a program to test the equality of two arrays.
+class Program 
+	{
+	   public static void main(String[] args)
+	   {
+		int[] a = {1,2,3,4,5}
+		int[] b = {1, 2, 3,4,5}
+		
+		bool flag = true;
+		
+		for (int i = 0; i < a.Length; i++)
+		{
+		   if (a[i] != b[i])
+		   break;
+		}
+	   }
+ 	   if(flag)
+		Console.WriteLine("Array are equal");
+	  }
+	  else
+	  {
+	        Console.WriteLine("Array are not equal");
+	  }
+	}
+
+//2. Write a program to check the number 789 is palindrome or not.
+class Palindrome
+	{
+	public static void Main(Stirng[] args){
+	
+		int num - 789;
+		int temp=0;
+		int rev = 0;
+
+		Console.Write("Enter the number: ");
+		if(flag)
+		Console.WriteLine("Array are equal");
+	 	}
+	 	 else
+	 	{
+	        Console.WriteLine("Array are not equal");
+	  	}
+
+		
+
+//3. Write a program to calculate sum and average of array elements.
+class Sum
+{
+	public static void Main(String[] args)
+	{
+	   int a, b, c;
+
+	   Console.Write("Enter the first number: );
+	   a = int.Parse(Console.ReadLine);
+
+	   Console.Write("Enter the Second number: );
+	   b = int.Parse("Console.ReadLine);
+
+	   Console.Write("Enter the Second number: );
+	   c = int.Parse("Console.ReadLine);
+
+	   c = a + b;
+	
+	   Console.WriteLine("Sum of the number: ");
+        }
+
+//4. write a program to print the ascii code of "love" from the string "I love India".
+class ascii
+	{
+	  public static void Main(String[] args)
+	     {
+		int 
+//5. write a program to find if given number is prime or not.
+class primenum
+{
+	public static void Main(String[] args)
+	{
+	        
+	}
+
+//6. 
+
+a) 
+
+class Program 
+{
+	public static void Main(String[] args)
+	{
+	   for(i=1; i<=5; i++)
+		{
+		for(int j=i; j <=1; j--)
+		    {
+			Console.Write(j);
+		    }
+		    Console.WriteLine();
+		}
+	  }
+    }
+
+b)star pattern:-
+
+class star
+	{
+	public static void Main(String[] args)
+	{
+	   for(int i = 1; i <= 3; i++)
+		{
+		for(int j = 1; j<=1; j++)
+		Console.Weite("* ");		
+		Console.WriteLine();
+	        }
+		
+	    for (int i = 2; i >= 1; i--)
+		{
+		   for(int j = 1;j <= 1; j++)
+			Consol.Write("* ");
+		}
+		Console.WriteLine();
+	}
+    }
+
+c)
+
+
+
+
+
+		
+
+
+
+
+	
+	
+
+
+ 
+
+	
+	   
+
+	   
+	   
